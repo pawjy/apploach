@@ -14,7 +14,7 @@ Crypt::OpenSSL::RSA~0.41
 Crypt::OpenSSL::Random~0.17
 Crypt::PK::RSA~0.091
 Cwd~3.75
-Data::Dumper~2.183
+Data::Dumper~2.193
 Digest::SHA~6.04
 Encode~3.25
 Exporter::Lite~0.09
@@ -22,7 +22,7 @@ File::Path~2.20
 File::Slurp~9999.32
 File::Temp~0.2312
 File::Which~1.27
-Filter::Util::Call~1.65
+Filter::Util::Call~1.66
 IO::AIO~4.81
 IO::FDPass~1.3
 IO::Handle~1.55
