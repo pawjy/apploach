@@ -5,7 +5,7 @@ AnyEvent::Fork~1.32
 Bytes::Random::Secure::Tiny~1.011
 Call::Context~0.05
 Canary::Stability~2013
-Carp::Heavy~1.50
+Carp~1.50
 Class::Accessor::Fast~0.51
 Convert::ASN1~0.39
 Crypt::Format~0.12
@@ -18,7 +18,7 @@ Data::Dumper~2.193
 Digest::SHA~6.04
 Encode~3.25
 Exporter::Lite~0.09
-File::Path~2.23
+File::Path~2.24
 File::Slurp~9999.32
 File::Temp~0.2312
 File::Which~1.27
@@ -32,7 +32,7 @@ Math::BigInt~2.005003
 Math::ProvablePrime~0.51
 Method::WeakCallback~0.04
 Module::Runtime~0.018
-Net::SSLeay~1.98
+Net::SSLeay~2.00
 Path::Class~0.37
 Path::Tiny~0.150
 Proc::FastSpawn~1.2
